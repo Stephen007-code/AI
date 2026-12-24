@@ -1,0 +1,11 @@
+Stacks and queues
+
+A stack is a linear data structure that follows the Last In, First Out rule, often written as LIFO. The element added most recently is the first one removed. Adding an element to a stack is called push. Removing the top element is called pop. Looking at the top element without removing it is called peek. A stack of plates is a common picture: you place a plate on the top and you also take a plate from the top.
+
+Trying to pop from an empty stack is called underflow. Trying to push into a full stack of fixed size is called overflow. Stacks are used to undo actions in an editor, to remember pages visited in a browser, to check whether brackets in an expression are balanced, and to keep track of method calls while a program runs.
+
+A queue is a linear data structure that follows the First In, First Out rule, written as FIFO. The element that has waited longest is removed first. Adding an element at the rear is called enqueue. Removing an element from the front is called dequeue. People waiting in a line at a ticket counter form a queue.
+
+Queues are used for print jobs waiting for a printer, for requests waiting for a server, and for breadth first search in graphs. A circular queue reuses empty spaces at the beginning of a fixed array. A priority queue removes the element with the highest priority before others.
+
+In an array implementation of a stack, push and pop each take constant time. A linked list can also implement a stack or a queue and can grow while the program runs.

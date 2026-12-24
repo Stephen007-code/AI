@@ -1,0 +1,25 @@
+{
+  "questions": [
+    {"question": "Which rule does a stack follow?",
+     "options": ["First In, First Out", "Last In, First Out", "Highest priority first", "Random order"],
+     "answer_index": 1,
+     "explanation": "The notes say a stack follows Last In, First Out (LIFO)."},
+    {"question": "What is the operation that removes the top element of a stack?",
+     "options": ["push", "enqueue", "pop", "peek"],
+     "answer_index": 2,
+     "explanation": "The notes say removing the top element is called pop."},
+    {"question": "Trying to pop from an empty stack is called what?",
+     "options": ["underflow", "overflow", "dequeue", "peek"],
+     "answer_index": 0,
+     "explanation": "The notes define underflow this way."},
+    {"question": "Where is an element added in a queue?",
+     "options": ["At the front", "In the middle", "At the top", "At the rear"],
+     "answer_index": 3,
+     "explanation": "The notes say adding at the rear is called enqueue."},
+    {"question": "Which queue reuses empty spaces at the beginning of a fixed array?",
+     "options": ["Priority queue", "Circular queue", "Print queue", "Linked stack"],
+     "answer_index": 1,
+     "explanation": "The notes say a circular queue reuses those spaces."}
+  ],
+  "message": ""
+}
